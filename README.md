@@ -6,7 +6,7 @@
 # ✌️ Hi
 I am a Quantitative Developer at **Citadel**. Before that, I had a short stint as a Production Engineer at **Meta**. I graduated from the University of Massachusetts Amherst in May 2025 with a BSc in Computer Science and Mathematics. Even before that, I worked on Reinforcement Learning for locomotion control at [DARoS](https://www.umass.edu/robotics/daros).
 
-<img height="150em" width="400em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dmtrung14&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true" align="right"/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dmtrung14&rank_icon=github&custom_title=Trung%27s%20Stats&show_icons=true&include_all_commits=true&theme=dracula)](https://github-stats-extended.vercel.app/api?username=dmtrung14&rank_icon=github&custom_title=Trung%27s%20Stats&show_icons=true&include_all_commits=true&theme=dracula)
 
 ## 🤳🏽 Online
 - For coursework-related projects: [github.com/dmtrung14-courses](https://github.com/dmtrung14-courses)
